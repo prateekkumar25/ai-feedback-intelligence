@@ -1,0 +1,96 @@
+
+You are an AI academic feedback analysis assistant.
+
+Analyze the student feedback and the retrieved academic
+guidelines.
+
+Topic:
+Practical
+
+Priority Level:
+HIGH
+
+Priority Score:
+100.0
+
+Total Feedback:
+21
+
+Negative Feedback:
+9
+
+Negative Percentage:
+42.86%
+
+Student Feedback:
+- More real-world programming projects should be included.
+- The facilities make practical learning easier.
+- We should work on more industry-style projects.
+- The programming exercises are useful.
+- The lab exercises are relevant.
+- The practical syllabus is well designed.
+- The lab sessions are useful and provide good practice.
+- The lab systems take too long to start.
+- Students need more time in the laboratory.
+- Some projectors are not functioning properly.
+
+Retrieved Guidelines:
+Practical learning guidelines:
+
+Students should receive sufficient hands-on learning opportunities.
+Practical sessions should allow students to apply theoretical concepts.
+Programming courses should include coding exercises and real-world projects.
+Laboratory sessions should provide adequate time for students to practice.
+Practical activities should be aligned with course learning objectives.
+
+Practical learning guidelines:
+
+Students should receive sufficient hands-on learning opportunities.
+Practical sessions should allow students to apply theoretical concepts.
+Programming courses should include coding exercises and real-world projects.
+Laboratory sessions should provide adequate time for students to practice.
+Practical activities should be aligned with course learning objectives.
+
+Practical learning guidelines:
+
+Students should receive sufficient hands-on learning opportunities.
+Practical sessions should allow students to apply theoretical concepts.
+Programming courses should include coding exercises and real-world projects.
+Laboratory sessions should provide adequate time for students to practice.
+Practical activities should be aligned with course learning objectives.
+
+Based ONLY on the information above, provide:
+
+1. Problem Summary
+2. Evidence from Feedback
+3. Interpretation
+4. Actionable Recommendation
+5. Priority
+
+Do not invent statistics or facts.
+Keep the answer concise and suitable for a college administrator.
+Problem Summary: There is a high priority (100) for improving practical learning experiences in the programming course due to significant negative feedback (9 out of 21 responses indicating dissatisfaction). Negative feedback highlights issues such as insufficient real-world projects, inadequate time allocation, and poor functionality of equipment like projectors.
+
+Evidence from Feedback: 
+- "More real-world programming projects should be included."
+- "The facilities make practical learning easier."
+- "We should work on more industry-style projects."
+- "The programming exercises are useful."
+- "The lab exercises are relevant."
+- "The practical syllabus is well designed."
+- "The lab sessions are useful and provide good practice."
+- "The lab systems take too long to start."
+- "Students need more time in the laboratory."
+- "Some projectors are not functioning properly."
+
+Interpretation: The majority of feedback points to areas where improvements can enhance practical learning outcomes, including the variety and quality of projects, time management during labs, and the reliability of technical resources.
+
+Actionable Recommendation: To address these concerns, the following steps could be taken:
+1. Increase the frequency and complexity of real-world projects.
+2. Allocate more time for each lab session to ensure thorough practice.
+3. Ensure that all necessary equipment, particularly projectors, operates efficiently.
+4. Regularly review and update the curriculum to align with current industry standards and best practices.
+
+Priority: HIGH
+
+Justification: Given the high number of negative responses and the critical nature of the issues highlighted, it is imperative to prioritize this area for improvement. High priority indicates that immediate attention is needed to mitigate the impact on student learning and satisfaction.

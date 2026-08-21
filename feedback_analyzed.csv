@@ -1,0 +1,90 @@
+feedback_id,feedback,clean_feedback,sentiment,confidence,topic
+1,The academic mentors are supportive.,the academic mentors are supportive,POSITIVE,0.9998272061347961,Faculty Support
+2,More real-world programming projects should be included.,more realworld programming projects should be included,POSITIVE,0.7266514301300049,Practical
+3,The faculty is friendly and supportive.,the faculty is friendly and supportive,POSITIVE,0.9998527765274048,Teaching
+4,The teaching quality is satisfactory.,the teaching quality is satisfactory,POSITIVE,0.999821126461029,Teaching
+5,The course content is well structured.,the course content is well structured,POSITIVE,0.9998557567596436,Course Content
+6,The assignments help me understand the concepts better.,the assignments help me understand the concepts better,POSITIVE,0.9455254077911377,Assignments
+7,The facilities make practical learning easier.,the facilities make practical learning easier,POSITIVE,0.9988456964492798,Practical
+8,The examination pattern is clear and fair.,the examination pattern is clear and fair,POSITIVE,0.9996262788772583,Examination
+9,The examination schedule was inconvenient.,the examination schedule was inconvenient,NEGATIVE,0.9996040463447571,Examination
+10,The exams are too difficult compared with what was taught.,the exams are too difficult compared with what was taught,NEGATIVE,0.9994891881942749,Examination
+11,The assignment deadlines are too close together.,the assignment deadlines are too close together,NEGATIVE,0.999671220779419,Assignments
+12,Students can easily check their attendance.,students can easily check their attendance,POSITIVE,0.9420850872993469,Attendance
+13,There are occasional errors in the attendance records.,there are occasional errors in the attendance records,NEGATIVE,0.9976980090141296,Attendance
+14,We should work on more industry-style projects.,we should work on more industrystyle projects,NEGATIVE,0.9937134385108948,Practical
+15,The internet speed should be improved.,the internet speed should be improved,NEGATIVE,0.9852352142333984,Infrastructure
+16,The programming exercises are useful.,the programming exercises are useful,POSITIVE,0.9989950060844421,Practical
+17,The laboratory computers are slow.,the laboratory computers are slow,NEGATIVE,0.9997652173042297,Infrastructure
+18,The course topics are interesting.,the course topics are interesting,POSITIVE,0.9998206496238708,Course Content
+20,Some assignments require too much repetitive work.,some assignments require too much repetitive work,NEGATIVE,0.9992639422416687,Assignments
+21,The lab exercises are relevant.,the lab exercises are relevant,POSITIVE,0.9997236132621765,Practical
+22,The exam duration is sometimes insufficient.,the exam duration is sometimes insufficient,NEGATIVE,0.9992438554763794,Examination
+23,Some classrooms need better ventilation.,some classrooms need better ventilation,NEGATIVE,0.9988662004470825,Teaching
+24,The evaluation process is transparent.,the evaluation process is transparent,NEGATIVE,0.9841139316558838,Examination
+26,The practical syllabus is well designed.,the practical syllabus is well designed,POSITIVE,0.9998106360435486,Practical
+27,Doubt sessions should be conducted more regularly.,doubt sessions should be conducted more regularly,NEGATIVE,0.9941883087158203,Faculty Support
+28,The teacher is well prepared for every class.,the teacher is well prepared for every class,POSITIVE,0.9996969699859619,Teaching
+29,The examination system works well overall.,the examination system works well overall,POSITIVE,0.9997043013572693,Examination
+30,The lab sessions are useful and provide good practice.,the lab sessions are useful and provide good practice,POSITIVE,0.9998376369476318,Practical
+31,The workload of assignments is manageable.,the workload of assignments is manageable,POSITIVE,0.9970947504043579,Assignments
+32,Attendance records are updated regularly.,attendance records are updated regularly,POSITIVE,0.9989369511604309,Attendance
+33,More time should be given for students to ask doubts.,more time should be given for students to ask doubts,NEGATIVE,0.995267927646637,Faculty Support
+34,The lab systems take too long to start.,the lab systems take too long to start,NEGATIVE,0.999392032623291,Practical
+35,Students need more time in the laboratory.,students need more time in the laboratory,NEGATIVE,0.9958440661430359,Practical
+37,Students need better access to faculty outside lecture hours.,students need better access to faculty outside lecture hours,NEGATIVE,0.9993107318878174,Teaching
+39,The exam questions are relevant.,the exam questions are relevant,POSITIVE,0.9996119141578674,Examination
+40,We need more time to complete complex assignments.,we need more time to complete complex assignments,NEGATIVE,0.9990977048873901,Assignments
+41,Attendance updates are sometimes delayed.,attendance updates are sometimes delayed,NEGATIVE,0.9935484528541565,Attendance
+42,The faculty members are supportive and approachable.,the faculty members are supportive and approachable,POSITIVE,0.9998384714126587,Teaching
+43,The classroom facilities are comfortable.,the classroom facilities are comfortable,POSITIVE,0.999794065952301,Infrastructure
+44,More practice questions should be provided before examinations.,more practice questions should be provided before examinations,NEGATIVE,0.9862050414085388,Examination
+45,The support available outside class is limited.,the support available outside class is limited,NEGATIVE,0.9987484216690063,Teaching
+48,Some topics should be updated according to industry trends.,some topics should be updated according to industry trends,NEGATIVE,0.8585876822471619,Course Content
+51,The content is useful for future studies.,the content is useful for future studies,POSITIVE,0.998855471611023,Course Content
+53,The course content needs more practical examples.,the course content needs more practical examples,NEGATIVE,0.9994762539863586,Course Content
+54,There are not enough hands-on exercises in the course.,there are not enough handson exercises in the course,NEGATIVE,0.9992770552635193,Course Content
+56,Some projectors are not functioning properly.,some projectors are not functioning properly,NEGATIVE,0.9997856020927429,Practical
+57,The exam timetable should provide more preparation time.,the exam timetable should provide more preparation time,NEGATIVE,0.9984127283096313,Examination
+58,The workload becomes stressful near examinations.,the workload becomes stressful near examinations,NEGATIVE,0.9953988194465637,Examination
+60,The exams adequately test our understanding of the subject.,the exams adequately test our understanding of the subject,NEGATIVE,0.9320104718208313,Examination
+62,The attendance requirement is too strict.,the attendance requirement is too strict,NEGATIVE,0.9986429810523987,Attendance
+64,Teachers encourage students to ask questions.,teachers encourage students to ask questions,POSITIVE,0.9972056746482849,Teaching
+67,The technical facilities support our learning.,the technical facilities support our learning,POSITIVE,0.9997226595878601,Infrastructure
+70,The syllabus is too broad for the available time.,the syllabus is too broad for the available time,NEGATIVE,0.9993001222610474,Practical
+71,Some topics in the syllabus are outdated.,some topics in the syllabus are outdated,NEGATIVE,0.9997660517692566,Course Content
+75,The attendance system works well.,the attendance system works well,POSITIVE,0.9997944235801697,Infrastructure
+78,The topics are relevant to current industry requirements.,the topics are relevant to current industry requirements,POSITIVE,0.9990137815475464,Course Content
+79,The lab needs newer computers.,the lab needs newer computers,NEGATIVE,0.9984446167945862,Practical
+80,Practical classes often feel too short.,practical classes often feel too short,NEGATIVE,0.9996498823165894,Teaching
+84,Computer systems frequently have software issues.,computer systems frequently have software issues,NEGATIVE,0.9977127313613892,Infrastructure
+85,Faculty members respond quickly when students need help.,faculty members respond quickly when students need help,POSITIVE,0.997663140296936,Teaching
+86,More practical demonstrations would be helpful.,more practical demonstrations would be helpful,NEGATIVE,0.9962128400802612,Practical
+91,The teacher explains concepts clearly and answers questions well.,the teacher explains concepts clearly and answers questions well,POSITIVE,0.999754011631012,Teaching
+96,The question papers are well structured.,the question papers are well structured,POSITIVE,0.9998437166213989,Examination
+98,The teacher provides useful examples during lectures.,the teacher provides useful examples during lectures,POSITIVE,0.998252809047699,Teaching
+99,The assignment evaluation is fair.,the assignment evaluation is fair,POSITIVE,0.9984222650527954,Assignments
+101,There are too many assignments and not enough time to complete them.,there are too many assignments and not enough time to complete them,NEGATIVE,0.9995633959770203,Assignments
+103,The instructor sometimes moves too quickly.,the instructor sometimes moves too quickly,NEGATIVE,0.9973642230033875,Teaching
+104,The explanations are difficult to follow during complex topics.,the explanations are difficult to follow during complex topics,NEGATIVE,0.9987320303916931,Teaching
+107,The attendance policy is clearly communicated.,the attendance policy is clearly communicated,POSITIVE,0.9990915060043335,Attendance
+109,We need more practical coding sessions.,we need more practical coding sessions,NEGATIVE,0.9994377493858337,Practical
+117,The attendance policy is fair.,the attendance policy is fair,POSITIVE,0.9990895986557007,Attendance
+118,The assignment questions are sometimes unclear.,the assignment questions are sometimes unclear,NEGATIVE,0.9949421286582947,Assignments
+119,The mentoring system is helpful.,the mentoring system is helpful,POSITIVE,0.9996009469032288,Faculty Support
+122,The curriculum is well organized.,the curriculum is well organized,POSITIVE,0.999848484992981,Course Content
+129,The assignment topics are interesting.,the assignment topics are interesting,POSITIVE,0.9996786117553711,Assignments
+131,The internet connection in the laboratory is unreliable.,the internet connection in the laboratory is unreliable,NEGATIVE,0.9995455145835876,Infrastructure
+132,The attendance portal is convenient.,the attendance portal is convenient,POSITIVE,0.9970754384994507,Attendance
+141,The classrooms need better technical equipment.,the classrooms need better technical equipment,NEGATIVE,0.9993249177932739,Infrastructure
+142,Coding practice is insufficient for this subject.,coding practice is insufficient for this subject,NEGATIVE,0.9996064305305481,Practical
+148,The exam syllabus was communicated clearly.,the exam syllabus was communicated clearly,POSITIVE,0.9846605658531189,Practical
+149,The course provides enough opportunities to practice concepts.,the course provides enough opportunities to practice concepts,POSITIVE,0.999647855758667,Practical
+155,The course content is relevant and useful.,the course content is relevant and useful,POSITIVE,0.9998648166656494,Course Content
+159,The submission process is easy to follow.,the submission process is easy to follow,POSITIVE,0.997413694858551,Assignments
+163,The assignments are relevant to the course.,the assignments are relevant to the course,POSITIVE,0.9996035695075989,Assignments
+166,The lab infrastructure is good and well maintained.,the lab infrastructure is good and well maintained,POSITIVE,0.9998581409454346,Practical
+171,More one-to-one academic guidance is needed.,more onetoone academic guidance is needed,NEGATIVE,0.9961291551589966,Faculty Support
+172,The practical sessions are engaging.,the practical sessions are engaging,POSITIVE,0.9998770952224731,Practical
+183,The syllabus provides a good foundation.,the syllabus provides a good foundation,POSITIVE,0.9998571872711182,Practical
+191,The computer labs are clean and organized!!!@.,the computer labs are clean and organized,POSITIVE,0.9980621933937073,Practical

@@ -1,0 +1,7 @@
+Practical learning guidelines:
+
+Students should receive sufficient hands-on learning opportunities.
+Practical sessions should allow students to apply theoretical concepts.
+Programming courses should include coding exercises and real-world projects.
+Laboratory sessions should provide adequate time for students to practice.
+Practical activities should be aligned with course learning objectives.

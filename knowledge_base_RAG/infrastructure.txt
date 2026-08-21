@@ -1,0 +1,7 @@
+Infrastructure guidelines:
+
+Computer laboratories should provide functional computer systems.
+Laboratory equipment should be maintained regularly.
+Students should have reliable internet access for academic activities.
+Classrooms should have functional technical equipment.
+Infrastructure should support effective practical and academic learning.

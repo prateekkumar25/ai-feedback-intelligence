@@ -1,0 +1,9 @@
+topic,total_feedback,negative_feedback,negative_percentage,priority_score,priority
+Assignments,11,5,45.45,55.55,MEDIUM
+Attendance,8,3,37.5,33.33,LOW
+Course Content,10,4,40.0,44.44,MEDIUM
+Examination,12,8,66.67,88.89,HIGH
+Faculty Support,5,3,60.0,33.33,LOW
+Infrastructure,8,5,62.5,55.55,MEDIUM
+Practical,21,9,42.86,100.0,HIGH
+Teaching,14,6,42.86,66.67,MEDIUM
